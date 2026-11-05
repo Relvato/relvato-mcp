@@ -1,7 +1,7 @@
 {
   "name": "relvato",
   "displayName": "Relvato",
-  "version": "3.5.1",
+  "version": "3.5.2",
   "description": "Website monitoring with Relvato's hosted MCP server: uptime and SSL, checkout and logins, security, Core Web Vitals, SEO with Google Search Console and Bing, visual changes, domain and DNS, and legal compliance. Report on a site, explain its search traffic, review its security, set up monitoring, check the site after a deploy and fix failures.",
   "author": {
     "name": "Relvato",

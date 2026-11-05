@@ -3,7 +3,7 @@
   "name": "com.relvato/relvato",
   "title": "Relvato",
   "description": "Website monitoring: uptime, checkout, SEO (Search Console, Bing), security, speed, DNS, compliance.",
-  "version": "3.5.1",
+  "version": "3.5.2",
   "websiteUrl": "https://www.relvato.com/developers",
   "repository": {
     "url": "https://github.com/Relvato/relvato-mcp",

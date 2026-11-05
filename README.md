@@ -169,10 +169,11 @@ With an API key, VS Code can ask for it once and store it securely, so it never 
 
 ### Gemini CLI
 
-Install the extension from this repository:
+Install the extension from its own repository, [Relvato/relvato-gemini](https://github.com/Relvato/relvato-gemini)
+(it moved there in 3.5.2; if you installed it from this repository, run `gemini extensions uninstall relvato` first):
 
 ```bash
-gemini extensions install https://github.com/Relvato/relvato-mcp
+gemini extensions install https://github.com/Relvato/relvato-gemini
 ```
 
 It asks for your Relvato API key ([create one](https://app.relvato.com/api-access)) and keeps it in your system
