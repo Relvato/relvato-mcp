@@ -90,7 +90,7 @@ Then run `/mcp`, choose **plugin:relvato:relvato**, then **Authenticate**. The s
 | `/relvato:site-health [site]` | Reports how a site is doing across all its monitors (uptime, user flows, security, speed, SEO, design, domain, compliance) and what needs attention first. Reads results only. |
 | `/relvato:search-traffic [site] [google\|bing]` | Explains the site's Google Search Console and Bing Webmaster Tools numbers against its usual: clicks, impressions, position, pages in the index, the pages and queries losing ground, crawl errors and sitemaps, plus SEO integrity and AI answer engines. |
 | `/relvato:security-review [site]` | Reviews the security monitors: vulnerable plugins, signs of a hack, changed files, new admins, exposed files and new scripts, in order of urgency, and what to do first. |
-| `/relvato:setup [url]` | Adds the site this repo deploys, proves ownership (it can add the verification meta tag to your code), picks monitors for what matters and starts the first runs. |
+| `/relvato:setup [url]` | Adds the site this repo deploys, picks monitors for what matters, runs the public ones right away and shows the results, then explains what proving ownership adds and every way to do it (it can add the verification meta tag to your code, or Google Search Console or Bing can vouch for the site). |
 | `/relvato:check-after-deploy [site] [group]` | Runs the site's monitors after a deploy, says how long they'll take, and reports what passed and what broke, with links. Only runs when you type it, since runs use your monthly quota. |
 | `/relvato:fix-failure [run]` | Reads a failed run and its fix brief, finds the cause in the code (including what changed since it last passed), makes the smallest fix with your OK, then re-runs that monitor. |
 
