@@ -1,6 +1,6 @@
 ---
 name: search-traffic
-description: Explain a website's search traffic and SEO health from Relvato's monitors — Google Search Console and Bing Webmaster Tools clicks, impressions, click-through rate and average position against the site's usual, pages in the index, the pages and queries losing ground, crawl errors and sitemaps — plus SEO integrity (noindex, robots.txt, canonicals), redirects and readiness for AI answer engines. Use when the user asks about their Google or Bing traffic, rankings, indexing, a drop in search, or SEO.
+description: Explain a website's search traffic and SEO health from Relvato's monitors — Google Search Console and Bing Webmaster Tools clicks, impressions, click-through rate and average position against the site's usual, pages in the index, the pages and queries losing ground, crawl errors and sitemaps — plus SEO integrity (noindex, robots rules, canonicals), redirects and readiness for AI answer engines. Use when the user asks about their Google or Bing traffic, rankings, indexing, a drop in search, or SEO.
 argument-hint: "[site URL or name] [google|bing]"
 ---
 
@@ -17,7 +17,7 @@ If the user named a site, use it; otherwise call `list_sites` and ask if there a
 Call `list_checks` for the site. Relvato's SEO / AEO group has:
 
 - `google-search` (Google Search Console) and `bing-search` (Bing Webmaster Tools): the engines' own numbers, read once a day
-- `seo-guard` (SEO integrity: noindex, robots.txt, canonicals, titles), `sitemap-health`, `redirect-health`, `i18n-health` (hreflang) and `aeo-ready` (AI answer engines)
+- `seo-guard` (SEO integrity: noindex, robots rules, canonicals, titles), `sitemap-health`, `redirect-health`, `i18n-health` (hreflang) and `aeo-ready` (AI answer engines)
 
 If none of these is added, offer to add them with `start_monitoring_for_goals` and the goal `search`, and only with the user's OK.
 
@@ -50,5 +50,5 @@ The run's findings say what regressed and, for a drop, what changed on the site 
 
 Offer what fits:
 - Run the search monitors now with `trigger_scan` and `group: "seo"`. Ask first: runs count toward the monthly quota, and the engines' numbers change only once a day.
-- Use the `fix-failure` skill when an SEO integrity finding points at the site's code: a noindex, a robots.txt rule or a canonical.
+- Use the `fix-failure` skill when an SEO integrity finding points at the site's code: a noindex, a robots rule or a canonical.
 - Add the SEO monitors that are missing.

@@ -42,7 +42,7 @@ Then list every way to prove it from `setup.proofOptions`, not just one, easiest
 - **Already in Google Search Console as an owner, or verified in Bing Webmaster Tools:** nothing changes on the site. The user signs in there with an owner's account from the site's Relvato page, then call `verify_site` with `method: "gsc"` or `method: "bing"`.
 - **The domain is on Cloudflare** (an active zone in the user's Cloudflare account): nothing changes on the site either. The user connects that Cloudflare account from the site's Relvato page (under Cloudflare; the access is read-only), then call `verify_site` with `method: "cloudflare"`. A zone that's still pending doesn't count. Connecting Cloudflare also adds the **Visitor errors (Cloudflare)** monitor, which watches the server errors real visitors get, from the site's Cloudflare traffic.
 - **No access to the code, or the user prefers DNS:** give them the TXT record (`dnsTxtHost`, `dnsTxtValue`) to add at their DNS provider, then call `verify_site` with `method: "dns"`. DNS can take a few minutes to update.
-- **WordPress:** the Relvato plugin is the proof. The user adds it from WordPress.org, activates it and clicks **Connect with Relvato** on its page in WordPress. Then call `verify_site`.
+- **WordPress:** the Relvato plugin is the proof. The user adds it from the WordPress plugin directory, activates it and clicks **Connect with Relvato** on its page in WordPress. Then call `verify_site`.
 
 If `verify_site` comes back not ready, show its `hint` and wait for the user before retrying. Never say ownership is proven before `verify_site` does.
 
