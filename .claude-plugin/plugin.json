@@ -12,7 +12,6 @@
   "repository": "https://github.com/Relvato/relvato-mcp",
   "license": "MIT",
   "keywords": ["website monitoring", "uptime", "ssl", "checkout", "woocommerce", "wordpress", "security", "malware", "vulnerabilities", "seo", "google search console", "bing webmaster tools", "core web vitals", "visual regression", "broken links", "dns", "accessibility", "cookie consent", "mcp"],
-  "icon": "./assets/logo.png",
   "documentationUrl": "https://www.relvato.com/developers",
   "supportUrl": "https://www.relvato.com/contact",
   "privacyPolicyUrl": "https://www.relvato.com/privacy",
