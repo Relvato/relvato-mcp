@@ -10,7 +10,7 @@ Use the Relvato MCP tools (`list_sites`, `list_checks`, `list_runs`, `get_run`, 
 
 ## 1. Which site
 
-Use `$ARGUMENTS` if it names a site; otherwise call `list_sites` and ask if there are several. If the tools aren't available or the user isn't signed in, tell them to connect Relvato and sign in (in Claude: Settings → Connectors; in Claude Code: run `/mcp`).
+If the user named a site, use it; otherwise call `list_sites` and ask if there are several. If the tools aren't available or the user isn't signed in, ask them to connect Relvato in Claude and sign in to Relvato, then try again.
 
 ## 2. Find the search monitors
 
@@ -23,7 +23,7 @@ If none of these is added, offer to add them with `start_monitoring_for_goals` a
 
 ## 3. Google or Bing not connected yet
 
-The engines' monitors need the site's owner to connect Google Search Console or Bing Webmaster Tools once, in the Relvato dashboard (the site's Settings → Search engines). That can't be done from here. When a run was skipped because the engine isn't connected, say so, give the user the site's Relvato link, and mention that the access is read-only.
+The engines' monitors need the site's owner to connect Google Search Console or Bing Webmaster Tools once, in the Relvato dashboard (on the site's page, under Search engines). That can't be done from here. When a run was skipped because the engine isn't connected, say so, give the user the site's Relvato link, and mention that the access is read-only.
 
 ## 4. Read the latest results
 

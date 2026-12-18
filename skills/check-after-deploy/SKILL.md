@@ -11,7 +11,7 @@ Use the Relvato MCP tools (`list_sites`, `site_overview`, `trigger_scan`, `list_
 
 ## 1. Which site
 
-Use the site from `$ARGUMENTS`. Otherwise call `list_sites` and pick the one whose address matches this project's production URL (see `package.json` `homepage`, `CNAME`, `vercel.json`, `netlify.toml` or the README). If it's ambiguous, ask. If the site isn't in Relvato yet, offer `/relvato:setup` instead. If the site isn't ready (ownership not proven), say so and stop.
+If the user named a site, use it. Otherwise call `list_sites` and pick the one whose address matches this project's live address (its homepage field, its domain file, the hosting config or the readme). If it's ambiguous, ask. If the site isn't in Relvato yet, offer to set it up with the setup skill instead. If the site isn't ready (ownership not proven), say so and stop.
 
 ## 2. Run the monitors
 
@@ -32,4 +32,4 @@ Summarize briefly:
 - **Failed or found issues:** for each, the monitor, what it found (from `get_run`), and the run link.
 - **Skipped:** the reason, for example a firewall challenge or an over-quota run.
 
-If anything failed, offer to fix it with `/relvato:fix-failure <runId>`. Don't accept or ignore any result yourself. If a change looks intended (for example a redesign the visual monitor flagged), ask the user. Only when they confirm, use `accept_visual_change`, `accept_structure_change` or `ignore_finding`; each can be undone.
+If anything failed, offer to fix it with the fix-failure skill. Don't accept or ignore any result yourself. If a change looks intended (for example a redesign the visual monitor flagged), ask the user. Only when they confirm, use `accept_visual_change`, `accept_structure_change` or `ignore_finding`; each can be undone.

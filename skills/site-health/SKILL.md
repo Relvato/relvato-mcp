@@ -10,9 +10,9 @@ Use the Relvato MCP tools (`list_sites`, `site_overview`, `get_site_health`, `li
 
 ## 1. Which site
 
-Use `$ARGUMENTS` if it names a site (its address or name). Otherwise call `list_sites`: with one site, use it; with several, ask which one, or give one line per site and go deeper on those that need attention.
+If the user named a site (its address or name), use it. Otherwise call `list_sites`: with one site, use it; with several, ask which one, or give one line per site and go deeper on those that need attention.
 
-If the tools aren't available or answer that the user isn't signed in, tell them to connect Relvato and sign in (in Claude: Settings → Connectors; in Claude Code: run `/mcp`). There's a free plan.
+If the tools aren't available or answer that the user isn't signed in, ask them to connect Relvato in Claude and sign in to Relvato (there's a free plan), then try again.
 
 ## 2. Read it
 

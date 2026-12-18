@@ -10,7 +10,7 @@ Use the Relvato MCP tools (`list_sites`, `site_overview`, `list_checks`, `list_r
 
 ## 1. Which site
 
-Use `$ARGUMENTS` if it names a site; otherwise call `list_sites` and ask if there are several. If the tools aren't available or the user isn't signed in, tell them to connect Relvato and sign in (in Claude: Settings → Connectors; in Claude Code: run `/mcp`).
+If the user named a site, use it; otherwise call `list_sites` and ask if there are several. If the tools aren't available or the user isn't signed in, ask them to connect Relvato in Claude and sign in to Relvato, then try again.
 
 ## 2. Read the security monitors
 
@@ -20,7 +20,7 @@ Call `site_overview` for what needs attention. Call `list_checks` to see which s
 - `hack-symptoms`: signs of a hack, such as spam pages, injected redirects or links, or a listing as unsafe
 - `file-integrity` and `theme-integrity`: core, plugin and theme files that changed, or files that shouldn't be there
 - `user-audit` and `admin-logins`: new or elevated admin users, and suspicious sign-ins
-- `exposure-scan`: backups, debug logs and config files anyone can download
+- `exposure-scan`: backups, debug logs and config files anyone can open
 - `script-origins`: new third-party scripts on the pages, a card skimmer's usual way in
 - `mixed-content`, `wp-health`, `backup-freshness` and `async-health`: hygiene
 
